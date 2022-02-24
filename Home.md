@@ -1,5 +1,3 @@
-Notes on Algorithms
--------------------
+### Notes on Algorithms
 
-Time complexity of list append
-https://wiki.python.org/moin/TimeComplexity
+Time complexity of python list [append](https://wiki.python.org/moin/TimeComplexity)
